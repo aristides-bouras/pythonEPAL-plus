@@ -6,9 +6,9 @@
 
 <p><b>Microsoft Store:</b></br>https://apps.microsoft.com/detail/9PF66LCL0CG8</p>
 
-<p><b>Windows installer:</b></br>https://github.com/arisbouras-png/pythonEPAL-plus/releases/latest/download/pythonEPAL-plus-setup.exe</p>
+<p><b>Windows installer:</b></br>https://github.com/aristides-bouras/pythonEPAL-plus/releases/latest/download/pythonEPAL-plus-setup.exe</p>
 
-<p><b>Windows, portable:</b></br>https://github.com/arisbouras-png/pythonEPAL-plus/releases/latest/download/pythonEPAL-plus-portable.exe</p>
+<p><b>Windows, portable:</b></br>https://github.com/aristides-bouras/pythonEPAL-plus/releases/latest/download/pythonEPAL-plus-portable.exe</p>
 
 <p><b>Linux, .deb:</b></br>https://github.com/aristides-bouras/pythonEPAL-plus/releases/latest/download/pythonepal-plus_amd64.deb</p>
 
